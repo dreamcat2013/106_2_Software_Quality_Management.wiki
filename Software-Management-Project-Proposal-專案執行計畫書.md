@@ -8,6 +8,7 @@ SMART 高雄‧校園創意市政提案競賽
 Member： 
 
 0651811 李培英
+
 0352042 李冠賢
 
 Project Description：
