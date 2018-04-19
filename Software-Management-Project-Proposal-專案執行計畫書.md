@@ -17,18 +17,20 @@ Project Description：
 
 Tools：
 
-硬體:桌上型電腦
-軟體:Android Studio、資料庫系統
+版本管控:github
 
 Reference：
 
 高雄市政府資訊中心
+
 高雄市警察局
+
 酷奇思數位園有限公司
 
 Job Division：
 
-李培英 	程式與系統撰寫
-李冠賢	協助資料收集與報告簡報
+李培英 	專案內容規劃
+
+李冠賢	版本與行程規劃管控
 	
 
