@@ -17,7 +17,9 @@ Project Description：
 
 Tools：
 
-版本管控:github
+專案管理:asana
+
+軟體版本管控:github
 
 Reference：
 
